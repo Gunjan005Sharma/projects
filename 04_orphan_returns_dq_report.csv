@@ -1,0 +1,8 @@
+return_id,order_id,return_date,product_id,returned_qty,return_reason,refund_amount,refund_status,return_condition,dq_issue
+RET-20103,ORD-99001,2025-11-18,PRD-1001,1,Size Too Small / Large,89.99,Completed,Opened - Good,Orphan Return - No Matching Order ID
+RET-20104,ORD-99002,2025-02-24,PRD-1006,1,Defective / Damaged Item,129.99,Completed,Opened - Good,Orphan Return - No Matching Order ID
+RET-20105,ORD-99003,2025-06-24,PRD-1003,2,Color / Style Not as Expected,149.0,Pending,Opened - Good,Orphan Return - No Matching Order ID
+RET-20106,ORD-99004,2025-02-28,PRD-1010,1,Changed Mind,145.0,Completed,Opened - Good,Orphan Return - No Matching Order ID
+RET-20107,ORD-99005,2025-11-07,PRD-1013,1,Technical / Connectivity Issue,199.99,Completed,Opened - Good,Orphan Return - No Matching Order ID
+RET-20108,ORD-99006,2025-08-14,PRD-1007,1,Arrived Broken in Transit,189.0,Completed,Opened - Good,Orphan Return - No Matching Order ID
+RET-20109,ORD-99007,2025-06-10,PRD-1004,1,Size Too Small / Large,64.0,Pending,Opened - Good,Orphan Return - No Matching Order ID
